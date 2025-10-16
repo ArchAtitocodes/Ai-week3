@@ -1,0 +1,9 @@
+tensorflow
+torch
+torchvision
+scikit-learn
+pandas
+matplotlib
+spacy
+streamlit
+reportlab
