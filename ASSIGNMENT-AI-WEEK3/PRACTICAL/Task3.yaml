@@ -1,0 +1,25 @@
+============================================================
+Review: I absolutely love my new Apple iPhone 14! The camera quality is fantastic.
+→ Extracted Entities: ['Apple', 'iPhone 14']
+→ Sentiment: Positive
+
+============================================================
+Review: The Samsung Galaxy buds are terrible. Battery life barely lasts two hours.
+→ Extracted Entities: ['Samsung']
+→ Sentiment: Negative
+
+============================================================
+Review: Amazon Echo is okay, but Alexa often misunderstands my commands.
+→ Extracted Entities: ['Amazon', 'Echo', 'Alexa']
+→ Sentiment: Neutral
+
+============================================================
+Review: The Sony headphones are comfortable and have amazing sound clarity.
+→ Extracted Entities: ['Sony']
+→ Sentiment: Positive
+
+============================================================
+Review: I’m disappointed with the Lenovo laptop. It keeps overheating after a week.
+→ Extracted Entities: ['Lenovo']
+→ Sentiment: Negative
+
